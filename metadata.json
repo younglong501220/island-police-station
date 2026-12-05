@@ -1,0 +1,6 @@
+{
+  "name": "鬥陣派出所：海島警局物語",
+  "description": "3D 海島警局經營與海空立體執法模擬遊戲，支援 RWD 雙平台自適應操作與 Web Audio 動態音效合成。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
